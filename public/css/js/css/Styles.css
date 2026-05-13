@@ -1,0 +1,170 @@
+/* =========================
+   VARIABLES
+========================= */
+:root {
+  --color-primario: #4f46e5;
+  --color-secundario: #6366f1;
+  --color-fondo: #f9fafb;
+  --color-texto: #111827;
+  --color-blanco: #ffffff;
+  --color-borde: #e5e7eb;
+}
+
+/* =========================
+   RESET BÁSICO
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* =========================
+   BODY
+========================= */
+body {
+  font-family: Arial, sans-serif;
+  background: var(--color-fondo);
+  color: var(--color-texto);
+  padding: 20px;
+}
+
+/* =========================
+   HEADER (FLEXBOX)
+========================= */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+nav {
+  display: flex;
+  gap: 10px;
+}
+
+nav button {
+  padding: 8px 12px;
+  border: none;
+  background: var(--color-secundario);
+  color: var(--color-blanco);
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+nav button:hover {
+  background: var(--color-primario);
+}
+
+/* =========================
+   MAIN GRID
+========================= */
+main {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 20px;
+}
+
+/* =========================
+   FORMULARIO (GRID)
+========================= */
+form {
+  display: grid;
+  gap: 10px;
+  background: var(--color-blanco);
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid var(--color-borde);
+}
+
+input, select, button {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid var(--color-borde);
+}
+
+button {
+  background: var(--color-primario);
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+/* =========================
+   LISTA DE TAREAS
+========================= */
+#listaTareas {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* TARJETAS */
+#listaTareas li {
+  background: var(--color-blanco);
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid var(--color-borde);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  animation: fadeIn 0.4s ease;
+}
+
+/* BOTONES DE TAREA */
+#listaTareas button {
+  margin-left: 5px;
+  background: crimson;
+}
+
+/* =========================
+   ANIMACIÓN
+========================= */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================
+   FOOTER
+========================= */
+footer {
+  margin-top: 30px;
+  text-align: center;
+  font-size: 14px;
+  color: gray;
+}
+
+/* =========================
+   RESPONSIVE (MÓVIL)
+========================= */
+@media (max-width: 768px) {
+
+  header {
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+  }
+
+  nav {
+    flex-wrap: wrap;
+  }
+
+  main {
+    grid-template-columns: 1fr;
+  }
+}

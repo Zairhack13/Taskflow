@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskFlow</title>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>TaskFlow 🚀</h1>
+    <nav>
+      <button data-filtro="todas">Todas</button>
+      <button data-filtro="estudio">Estudio</button>
+      <button data-filtro="trabajo">Trabajo</button>
+      <button data-filtro="personal">Personal</button>
+    </nav>
+  </header>
+
+  <!-- MAIN -->
+  <main>
+
+    <!-- FORMULARIO -->
+    <section>
+      <h2>Nueva tarea</h2>
+
+      <form id="formTarea">
+        <input 
+          type="text" 
+          id="titulo" 
+          placeholder="Escribe una tarea..." 
+          required
+          minlength="3"
+        >
+
+        <select id="categoria" required>
+          <option value="">Selecciona categoría</option>
+          <option value="estudio">Estudio</option>
+          <option value="trabajo">Trabajo</option>
+          <option value="personal">Personal</option>
+        </select>
+
+        <button type="submit">Agregar</button>
+      </form>
+    </section>
+
+    <!-- LISTA DE TAREAS -->
+    <section>
+      <h2>Lista de tareas</h2>
+      <ul id="listaTareas"></ul>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>TaskFlow - Proyecto Node.js 🚀</p>
+  </footer>
+
+  <!-- JS -->
+  <script src="js/app.js"></script>
+
+</body>
+</html>
